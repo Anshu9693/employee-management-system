@@ -1,10 +1,13 @@
 import React from 'react'
+import Login from './components/auth/Login'
+import EmployDashboard from './components/dashBoard/EmployDashboard'
 
 const App = () => {
   return (
-    <div className='bg-red-500' >
-      this is App.jsx file
-    </div>
+    <>
+    {/* <Login/> */}
+    <EmployDashboard/>
+    </>
   )
 }
 
